@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suryansh Online Center - Jamalpur Gogri</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; }
+        header { background-color: #0d47a1; color: white; padding: 30px 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 28px; }
+        header p { margin: 10px 0 20px; font-size: 16px; }
+        .btn-whatsapp { background-color: #25D366; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; }
+        .container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+        .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #0d47a1; border-bottom: 2px solid #e0e0e0; padding-bottom: 8px; }
+        ul { line-height: 1.8; }
+        footer { background-color: #222; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+        footer a { color: #25D366; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Suryansh Online Center</h1>
+    <p>सभी प्रकार के ऑनलाइन फॉर्म, सरकारी प्रमाण पत्र और डिजिटल सेवाओं का एक भरोसेमंद केंद्र</p>
+    <a class="btn-whatsapp" href="https://wa.me." target="_blank">WhatsApp पर बात करें</a>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>हमारे बारे में (About Us)</h2>
+        <p><strong>Suryansh Online Center</strong> (Jamalpur Gogri) में आपका स्वागत है। हम तेज, सुरक्षित और सटीक ऑनलाइन सेवाएं प्रदान करते हैं। चाहे सरकारी नौकरी का फॉर्म भरना हो, जाति-आय-निवास प्रमाण पत्र बनवाना हो या बैंकिंग और टिकट बुकिंग से जुड़ा कोई काम हो—हमारे यहां हर काम समय पर और पूरी जिम्मेदारी के साथ किया जाता है।</p>
+    </div>
+
+    <div class="card">
+        <h2>हमारी प्रमुख सेवाएं (Our Services)</h2>
+        <ul>
+            <li><strong>सरकारी नौकरी और परीक्षा फॉर्म:</strong> SSC, Railway, Police, Banking, BPSC, एडमिट कार्ड, रिजल्ट, स्कूल/कॉलेज एडमिशन और स्कॉलरशिप फॉर्म।</li>
+            <li><strong>प्रमाण पत्र और पहचान पत्र:</strong> जाति, आय और निवास प्रमाण पत्र (RTPS), नया पैन कार्ड और सुधार, आधार डाउनलोड/PVC कार्ड प्रिंट, आयुष्मान कार्ड, ई-श्रम और वोटर ID कार्ड।</li>
+            <li><strong>बैंकिंग और बिल भुगतान:</strong> आधार से पैसे निकालना और जमा करना (AEPS / Money Transfer), बिजली बिल, मोबाइल/DTH रिचार्ज, PM किसान e-KYC।</li>
+            <li><strong>अन्य डिजिटल सेवाएं:</strong> ट्रेन (IRCTC) और फ्लाइट टिकट बुकिंग, पासपोर्ट, ड्राइविंग लाइसेंस, कलर प्रिंटआउट, फोटोकॉपी, स्कैनिंग और लैमिनेशन।</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>जरूरी डॉक्यूमेंट्स चेकलिस्ट (Document Checklist)</h2>
+        <ul>
+            <li><strong>जाति / आय / निवास प्रमाण पत्र:</strong> आधार कार्ड, फोटो और स्व-घोषणा पत्र।</li>
+            <li><strong>नया पैन कार्ड (PAN Card):</strong> आधार कार्ड (मोबाइल नंबर लिंक होना जरूरी) और 2 पासपोर्ट साइज फोटो।</li>
+            <li><strong>सरकारी नौकरी फॉर्म:</strong> आधार कार्ड, 10वीं/12वीं मार्कशीट, फोटो, हस्ताक्षर (Signature), मोबाइल नंबर और ईमेल ID।</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>संपर्क करें और पता (Contact & Location)</h2>
+        <p><strong>पता:</strong> Rampur Road, Jamalpur Gogri, Near SBI</p>
+        <p><strong>कॉल / WhatsApp:</strong> <a href="tel:+917004548092">+91-7004548092</a></p>
+        <p><strong>खुलने का समय:</strong> सोमवार से रविवार — सुबह 9:00 बजे से शाम 8:00 बजे तक</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Suryansh Online Center | Rampur Road, Jamalpur Gogri, Near SBI</p>
+    <p><a href="https://wa.me" target="_blank">WhatsApp: +91-7004548092</a></p>
+</footer>
+
+</body>
+</html>
